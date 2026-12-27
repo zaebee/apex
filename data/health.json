@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-27T16:45:17.136Z",
+  "checkedAt": "2026-12-27T21:13:30.654Z",
   "ok": true,
-  "lastOkAt": "2026-12-27T16:45:17.136Z",
+  "lastOkAt": "2026-12-27T21:13:30.654Z",
   "entries": {
     "aura.zae.life": {
       "host": "aura.zae.life",
       "ok": false,
-      "code": 502,
+      "code": null,
       "finalUrl": null,
       "offSite": false
     },
@@ -27,14 +27,14 @@
     "grani.zae.life": {
       "host": "grani.zae.life",
       "ok": false,
-      "code": 502,
+      "code": null,
       "finalUrl": null,
       "offSite": false
     },
     "chat.zae.life": {
       "host": "chat.zae.life",
       "ok": false,
-      "code": null,
+      "code": 525,
       "finalUrl": null,
       "offSite": false
     },
@@ -47,8 +47,8 @@
     },
     "medicine.zae.life": {
       "host": "medicine.zae.life",
-      "ok": true,
-      "code": 200,
+      "ok": false,
+      "code": null,
       "finalUrl": null,
       "offSite": false
     },
